@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFile, writeFile } from "node:fs/promises";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/stoicheia/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/stoicheia/";
 const output = process.argv[3];
 assert.ok(output, "Supply the hosted base URL and a receipt path");
 const build = JSON.parse(

@@ -25,7 +25,7 @@ const report = {
   checkedAt: new Date().toISOString(),
   base,
   scope:
-    new URL(base).hostname === "antonsoo.github.io"
+    new URL(base).hostname === "anthonymerx.github.io"
       ? "Public production browser operation, actual native downloads and browser-offline use after the complete current worker takes control."
       : "Local production browser operation, actual native downloads and browser-offline use after the complete current worker takes control. No hosted-publication claim.",
   edition,

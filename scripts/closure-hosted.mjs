@@ -5,7 +5,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { chromium, firefox } from "playwright";
 
-const base = "https://antonsoo.github.io/stoicheia/";
+const base = "https://anthonymerx.github.io/stoicheia/";
 const out = resolve(process.argv[2] ?? "/tmp/stoicheia-hosted");
 await mkdir(out, { recursive: true });
 const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");

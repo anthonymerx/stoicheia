@@ -5,7 +5,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const output = path.resolve(process.argv[2] ?? "/tmp/stoicheia-gnomon-hosted");
-const base = "https://antonsoo.github.io/stoicheia/";
+const base = "https://anthonymerx.github.io/stoicheia/";
 await mkdir(output, { recursive: true });
 const expected = JSON.parse(await readFile("docs/gnomon-build.json", "utf8"));
 const report = {

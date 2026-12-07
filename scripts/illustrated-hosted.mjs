@@ -6,7 +6,7 @@ import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { chromium, firefox } from "playwright";
 
-const base = "https://antonsoo.github.io/stoicheia/",
+const base = "https://anthonymerx.github.io/stoicheia/",
   out = resolve(process.argv[2] ?? "/tmp/stoicheia-illustrated-hosted");
 await mkdir(out, { recursive: true });
 const hash = (b) => createHash("sha256").update(b).digest("hex");

@@ -76,7 +76,7 @@ philological validation boundaries.
 
 ## Published result
 
-The [live course](https://antonsoo.github.io/stoicheia/) serves this repair. Its
+The [live course](https://anthonymerx.github.io/stoicheia/) serves this repair. Its
 [direct HTTPS record](mixed-edition-publication.json) matches all 36 production
 files to the reviewed build and exercises all ten final steps, source browsing,
 shared state, the bisection controls and worker-served offline-emulation reloads

@@ -7,7 +7,7 @@ inspect it. The separate case study now moves Δ through the boundary while
 retaining ΑΓ = ΑΔ, then connects the interior-case repair to I.5's Greek and
 Latin statement.
 
-[Open the interior argument](https://antonsoo.github.io/stoicheia/#p=7&case=1&turn=55&case-step=2).
+[Open the interior argument](https://anthonymerx.github.io/stoicheia/#p=7&case=1&turn=55&case-step=2).
 The eight printed I.7 steps are unchanged. The supplement is explicitly modern;
 Ε and Ζ extend ΑΓ and ΑΔ for its explanation, and are not presented as printed
 I.7 labels. [Source notes](sources.md#the-supplementary-i7-case-study) distinguish

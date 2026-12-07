@@ -99,7 +99,7 @@ export async function measureStudy(s: MeasureState): Promise<string> {
     ),
   ]);
   const m = commonMeasure(s),
-    link = `https://antonsoo.github.io/stoicheia/measure.html${encodeMeasure(s)}`;
+    link = `https://anthonymerx.github.io/stoicheia/measure.html${encodeMeasure(s)}`;
   const csv = `data:text/csv;charset=utf-8,${encodeURIComponent(measureCsv(s))}`;
   return `<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"/><title>A measure in common · Saved reading</title><style>@font-face{font-family:"Noto Serif";src:url("${font}")}*{box-sizing:border-box}p{line-height:1.7}${css}</style></head><body class="mr-saved measure-page"><main>
 <header><p class="mr-kicker">STOICHEIA / EUCLID X.2–3</p><h1>A measure in common.</h1><p>Saved turn ${s.row + 1}; ${s.copies} copies fitted. Original longer length: ${s.kind === "diagonal" ? "the square diagonal √2" : `exact fraction ${s.n}/${s.d}`}. The original square side is one length unit. Selected reading ${s.passage + 1}; independently selected printed source p.${s.page}.</p><p><a href="${esc(link)}">Continue this experiment in the app</a> · <a download="stoicheia-common-measure.csv" href="${esc(csv)}">Save this exact record as CSV</a></p></header>

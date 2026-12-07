@@ -3,7 +3,7 @@
 Read Euclid, Archimedes and Pappus in Greek, Latin and English, with working diagrams, construction workshops and the original printed pages.
 
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-193d60)](LICENSE)
-[![Read the course](https://img.shields.io/badge/read-the_course-193d60)](https://antonsoo.github.io/stoicheia/)
+[![Read the course](https://img.shields.io/badge/read-the_course-193d60)](https://anthonymerx.github.io/stoicheia/)
 
 ![Euclid I.2: the equal remainders construction beside its Greek, Latin and English text](docs/assets/hero.png)
 
@@ -18,15 +18,15 @@ vocabulary entries, fourteen foundation statements and forty-six passage-based
 reading exercises. It is intended for an English-speaking reader who knows basic
 geometry and is beginning Greek or Latin.
 
-**[Open the course](https://antonsoo.github.io/stoicheia/)** ·
-[Source repository](https://github.com/antonsoo/stoicheia). The app is a static
+**[Open the course](https://anthonymerx.github.io/stoicheia/)** ·
+[Source repository](https://github.com/anthonymerx/stoicheia). The app is a static
 site; no package registry installation is required.
 
 ## Both read one. Only one is exact.
 
 ![An exact rational candidate beside rounded lengths and the nonzero residual](docs/assets/intersection-desktop.png)
 
-[Open the I.1 experiment](https://antonsoo.github.io/stoicheia/#p=1&s=3&intersection=1).
+[Open the I.1 experiment](https://anthonymerx.github.io/stoicheia/#p=1&s=3&intersection=1).
 The opening lesson lets you investigate its intersection warning.
 Choose **Test the intersection** below the proof, or follow the question beside
 **Join the intersection to the endpoints**. In your local build, open
@@ -60,7 +60,7 @@ base **3 or 9**. Target 36 has one fit at the half-line. Target 45 is
 impossible under that condition, but extending beyond the line fits it at
 **3**, since (12 + 3) × 3 = 45.
 
-The [public workshop](https://antonsoo.github.io/stoicheia/areas.html#ar-bench)
+The [public workshop](https://anthonymerx.github.io/stoicheia/areas.html#ar-bench)
 is published, with separate [hosted-file and browser evidence](docs/areas-review.md#evidence-boundary). After the quickstart below, open
 `http://127.0.0.1:4326/stoicheia/areas.html#ar-bench`, or choose **Two fits.
 One limit.** in the course’s companion workshops.
@@ -97,7 +97,7 @@ remainder one, but the sum is composite: **59 × 509**. The proof needs a prime
 outside the list, not a prime sum. With givens 3, 5, 7, the additional prime
 can even be 2.
 
-[Open the prime workshop](https://antonsoo.github.io/stoicheia/primes.html#pr-bench),
+[Open the prime workshop](https://anthonymerx.github.io/stoicheia/primes.html#pr-bench),
 or choose **Euclid’s extra prime** from the course’s companion workshops.
 After `npm run dev`, the local address is
 `http://127.0.0.1:4326/stoicheia/primes.html`.
@@ -177,7 +177,7 @@ being equal. A square’s diagonal to its side and 99 lengths to 70 agree in all
 `70√2 < 99`, while `70 × 99 = 99 × 70`. One disagreement defeats the condition
 that every pair of equimultiples agree.
 
-[Open the Book V workshop](https://antonsoo.github.io/stoicheia/ratios.html).
+[Open the Book V workshop](https://anthonymerx.github.io/stoicheia/ratios.html).
 After `npm run dev`, open `http://127.0.0.1:4326/stoicheia/ratios.html`, or choose
 **Thousands agree. One can disagree.** from the course’s companion workshops.
 - Choose the two multipliers independently, inspect exact integer comparisons,
@@ -222,7 +222,7 @@ independently construct π, demonstrate an exact physical mechanism or square
 the circle with straightedge and compass. Positive-time crossings have a limit;
 that limit is not a unique crossing of the final coincident lines.
 
-Open [the quadratrix workshop](https://antonsoo.github.io/stoicheia/quadratrix.html),
+Open [the quadratrix workshop](https://anthonymerx.github.io/stoicheia/quadratrix.html),
 or choose **The point the motion cannot draw** in the course's companion workshops.
 [Publication evidence](docs/quadratrix-publication.md) records the hosted files,
 four browser configurations and a fresh remote-clone build.
@@ -238,7 +238,7 @@ Extract the HTML before opening it.
 
 ## Copy the opening, through three lengths
 
-The sequential course connects **[I.22](https://antonsoo.github.io/stoicheia/#p=22&s=7) to [I.23](https://antonsoo.github.io/stoicheia/#p=23&s=5&a=32&r=1.15&x=0.25)**. Construct a triangle from
+The sequential course connects **[I.22](https://anthonymerx.github.io/stoicheia/#p=22&s=7) to [I.23](https://anthonymerx.github.io/stoicheia/#p=23&s=5&a=32&r=1.15&x=0.25)**. Construct a triangle from
 three suitable lengths, then use that result to copy a given rectilinear angle
 at a new point on a new line. I.8 supplies the final angle equality.
 - Change the two arbitrary point distances: the auxiliary triangle changes,
@@ -264,7 +264,7 @@ and reading practice remain directly available.
 
 ## Shorter route, larger angle
 
-**[Shorter route, larger angle](https://antonsoo.github.io/stoicheia/#p=21&s=9&m=55).**
+**[Shorter route, larger angle](https://anthonymerx.github.io/stoicheia/#p=21&s=9&m=55).**
 Move an interior meeting point to compare the outer route with the two segments
 inside it. Follow the intermediate route Β–Ε–Γ through two applications of I.20
 and two of I.16. Each conclusion has its own proof. The individual-leg readouts
@@ -277,7 +277,7 @@ exercises and the original pages 50–53 complete the sequential course through 
 
 ## A line that will not fit
 
-The **[A line that will not fit workshop](https://antonsoo.github.io/stoicheia/horn.html)** reads **Euclid III.16**. Try to put a straight ray
+The **[A line that will not fit workshop](https://anthonymerx.github.io/stoicheia/horn.html)** reads **Euclid III.16**. Try to put a straight ray
 between a circle and its tangent, then make it a million times shallower than
 a unit rise. The crossing disappears in the overview. Its exact certificate
 does not: the perpendicular foot remains strictly inside the circle.
@@ -329,7 +329,7 @@ room and the Archimedes workshop.
 
 ## Keep the safe side
 
-The **[Keep the safe side workshop](https://antonsoo.github.io/stoicheia/circle.html)** reads Archimedes'
+The **[Keep the safe side workshop](https://anthonymerx.github.io/stoicheia/circle.html)** reads Archimedes'
 _Measurement of a Circle_ 3. It asks a different question from a many-digit pi
 calculator: **which direction must an approximation point for the proof to work?**
 
@@ -389,7 +389,7 @@ uses Python `Fraction` and 100-digit half-angle geometry; it imports no app code
 
 ## A measure in common
 
-The [common-measure workshop](https://antonsoo.github.io/stoicheia/measure.html)
+The [common-measure workshop](https://anthonymerx.github.io/stoicheia/measure.html)
 reads **Euclid X.2–3**. Lay off lengths, keep the remainder, and distinguish
 finding no common measure yet from proving that none can exist.
 [Public source, hosted files and browser verification](docs/measure-publication.md).
@@ -450,7 +450,7 @@ and keep it unchanged during that review.
 
 ## Make I.2 yourself
 
-The [construction desk](https://antonsoo.github.io/stoicheia/desk.html) turns I.2 into a task you perform.
+The [construction desk](https://anthonymerx.github.io/stoicheia/desk.html) turns I.2 into a task you perform.
 Choose existing points, draw a centre-and-point circle or a straight line,
 and keep the crossing you need. There is no radius field or automatic length
 transfer. Undo, branch from an earlier operation, and replay your own transcript.
@@ -482,7 +482,7 @@ browser workflows. `npm run build` writes the complete site to `dist/`.
 
 ## Twice the stone, with sliding plates
 
-The **[mesolabe workshop](https://antonsoo.github.io/stoicheia/mesolabe.html)**
+The **[mesolabe workshop](https://anthonymerx.github.io/stoicheia/mesolabe.html)**
 follows the construction transmitted by Eutocius under Eratosthenes' name.
 Doubling every cube edge gives eight times the volume. Sliding three plates
 until four points align instead finds the two mean proportionals that give
@@ -516,7 +516,7 @@ remain unverified.
 
 ## A square, with nothing added
 
-The **[II.14 workshop](https://antonsoo.github.io/stoicheia/quadrature.html)** turns
+The **[II.14 workshop](https://anthonymerx.github.io/stoicheia/quadrature.html)** turns
 a rectangle into a square of equal area.
 
 A 9 by 4 rectangle has area 36. Averaging its sides gives 6.5, whose square
@@ -546,7 +546,7 @@ are a modern illustration of the II.5 relation.
 
 ## Equal leftovers, unequal shapes
 
-The [equal-complements workshop](https://antonsoo.github.io/stoicheia/gnomon.html)
+The [equal-complements workshop](https://anthonymerx.github.io/stoicheia/gnomon.html)
 follows the complete **I.43 and II.5** behind the extra-square relation.
 
 ![Equal complements in an oblique parallelogram, with the point constrained to its diagonal](docs/assets/gnomon-complements.png)
@@ -567,7 +567,7 @@ experiments, source images, font and measurements together.
 
 ## Three lengths: can they close?
 
-Open the [I.22 construction workshop](https://antonsoo.github.io/stoicheia/triangle.html).
+Open the [I.22 construction workshop](https://anthonymerx.github.io/stoicheia/triangle.html).
 It is also available locally after starting the app.
 The sequential course now reaches I.21; this separate workshop completes I.22.
 [Review, sources and publication boundary](docs/closure-review.md).
@@ -603,7 +603,7 @@ records the exact build bytes, direct browser downloads and offline navigation.
 Node.js 24 or later:
 
 ```sh
-git clone https://github.com/antonsoo/stoicheia.git
+git clone https://github.com/anthonymerx/stoicheia.git
 cd stoicheia && npm ci
 npm run dev
 ```
@@ -660,7 +660,7 @@ origins so an installed offline edition cannot hide source edits.
 - Move I.7’s second candidate while retaining its first distance, then reflect
   it across the base to see why the same-side hypothesis matters. In I.8, choose
   three lengths and compare the triangles by rigid motion.
-- Open I.7’s [missing-case exploration](https://antonsoo.github.io/stoicheia/#p=7&case=1&turn=55&case-step=2).
+- Open I.7’s [missing-case exploration](https://anthonymerx.github.io/stoicheia/#p=7&case=1&turn=55&case-step=2).
   Move Δ into the first triangle, find why the printed whole-and-part reason
   stops fitting, and repair it with I.5’s exterior angles. Inspect the exact
   boundary, reflection and coincidence too. Share a placement or save its
@@ -668,9 +668,9 @@ origins so an installed offline edition cannot hide source edits.
 - Explore both circle crossings in I.9 at 40°, 60° and 90°. The alternate ray
   can bisect, vanish or lie outside the given angle. I.10 then reuses the circles
   to construct a midpoint from I.1, I.9 and I.4.
-- In [I.12](https://antonsoo.github.io/stoicheia/#p=12&s=8), move the auxiliary point across the line. Compare a miss, tangency and two crossings, and see why the original other-side choice guarantees the chord. The midpoint comes from I.10, not a projection assigned as a construction permission.
-- In [I.14](https://antonsoo.github.io/stoicheia/#p=14&s=5), the sketch keeps the original angle premise and draws the supposed continuation off the line. Its measurements remain unequal; the contradiction's forced equality is explicitly conditional, including in downloads.
-- In [I.16's second construction](https://antonsoo.github.io/stoicheia/#p=16&s=8), make the work hidden by “similarly” visible. The modern labels Θ and Κ expand the source's abbreviated instruction. Neither inequality uses the later triangle-angle-sum theorem.
+- In [I.12](https://anthonymerx.github.io/stoicheia/#p=12&s=8), move the auxiliary point across the line. Compare a miss, tangency and two crossings, and see why the original other-side choice guarantees the chord. The midpoint comes from I.10, not a projection assigned as a construction permission.
+- In [I.14](https://anthonymerx.github.io/stoicheia/#p=14&s=5), the sketch keeps the original angle premise and draws the supposed continuation off the line. Its measurements remain unequal; the contradiction's forced equality is explicitly conditional, including in downloads.
+- In [I.16's second construction](https://anthonymerx.github.io/stoicheia/#p=16&s=8), make the work hidden by “similarly” visible. The modern labels Θ and Κ expand the source's abbreviated instruction. Neither inequality uses the later triangle-angle-sum theorem.
 - Open the printed page for either language, zoom it and pan with the keyboard.
   All fifty-four source pages are bundled. The full aligned passage is available below
   the plate, with links back to individual steps.
@@ -925,7 +925,7 @@ line, or a reproducible geometric counterexample, are especially useful.
 
 ## License
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`e2b2645`](https://github.com/antonsoo/stoicheia/tree/e2b2645) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`e2b2645`](https://github.com/anthonymerx/stoicheia/tree/e2b2645) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 [PolyForm Noncommercial 1.0.0](LICENSE) for code, English and teaching notes. Source Greek, Latin and page
 images are public domain. Noto Serif uses the SIL Open Font License; see
