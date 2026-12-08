@@ -33,17 +33,7 @@ jobs:
       - run: npx playwright install --with-deps chromium firefox
       - name: Verify the development quickstart
         run: |
-          node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 4328 --strictPort > /tmp/stoicheia-dev.log 2>&1 &
-          dev_pid=$!
-          trap 'kill "$dev_pid"' EXIT
-          for attempt in $(seq 1 30); do
-            if curl --fail --silent http://127.0.0.1:4328/stoicheia/ > /dev/null; then
-              break
-            fi
-            sleep 1
-          done
-          npm run test:dev -- http://127.0.0.1:4328/stoicheia/
-          SOLIDS_DEVELOPMENT=1 npm run test:solids -- http://127.0.0.1:4328/stoicheia/ /tmp/stoicheia-solids-dev
+          node scripts/dev-review.mjs
           npm run verify:solids-files -- /tmp/stoicheia-solids-dev
       - name: Verify the production reader in both browsers
         run: |
