@@ -93,6 +93,6 @@ export function intersectionCsv(s: IntersectionState): string {
     `3m_squared_minus_n_squared,${p.witness},integer witness of nonzero residual`,
     "model,rational-coordinate restriction,modern experiment accompanying Euclid I.1",
     "source,Heiberg 1883 I pp.8-13,Greek and Latin are public domain",
-    "license,PolyForm Noncommercial 1.0.0,Copyright 2026 Anthony Mercer",
+    "license,PolyForm Noncommercial 1.0.0,Copyright 2026-2027 Anthony Mercer",
   ].join("\n")}\n`;
 }

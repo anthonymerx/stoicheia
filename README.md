@@ -593,6 +593,7 @@ matter, including the one that this tempting single check misses.
   Both the course and workshop work offline once the edition is ready.
 
 [Saved reading](examples/stoicheia-I22-reading.html) ·
+[Reopen these settings](https://anthonymerx.github.io/stoicheia/triangle.html#a=50&b=60&c=40&step=4&side=1&trial=0&turn=45&read=0) ·
 [Printable reading](examples/stoicheia-I22-reading.pdf) ·
 [Measurements](examples/stoicheia-I22-measurements.csv).
 These are actual browser exports. [Hosted verification](docs/closure-hosted.json)
